@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Official Apology Form</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#ffd6e7,#fff4c7,#dff6ff);
+    text-align:center;
+    padding:60px 20px;
+}
+
+.card{
+    background:white;
+    max-width:700px;
+    margin:auto;
+    padding:35px;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+button{
+    padding:12px 20px;
+    margin:10px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+#msg{
+    margin-top:25px;
+    font-size:20px;
+    line-height:1.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🚨 Official Apology Form 🚨</h1>
+
+<h3>From: No Eyebrows</h3>
+
+<p>
+This website has been created because somebody
+called somebody else an egghead and apparently
+that was not appreciated.
+</p>
+
+<button onclick="excuse1()">🥚 Present Evidence</button>
+<button onclick="excuse2()">🤓 My Defense</button>
+<button onclick="forgive()">❤️ Forgive Me</button>
+
+<div id="msg"></div>
+
+</div>
+
+<script>
+
+function excuse1(){
+
+document.getElementById("msg").innerHTML =
+"Exhibit A: Your head is, objectively speaking, very head-shaped.<br><br>I thought this was valuable information.";
+
+}
+
+function excuse2(){
+
+document.getElementById("msg").innerHTML =
+"My lawyer has advised me to state that I was being affectionate, not annoying.<br><br>Unfortunately my lawyer is also me, so this may not help.";
+
+}
+
+function forgive(){
+
+document.getElementById("msg").innerHTML =
+"Okay, serious mode for 5 seconds. ❤️<br><br>" +
+
+"I'm sorry. I was trying to be funny and tease you, not hurt your feelings. Sometimes I forget that the things I find funny don't always land the same way for you.<br><br>" +
+
+"You are not an egghead.<br>" +
+
+"You are not annoying.<br>" +
+
+"Anyway, I love you and I am sorry. ❤️";
+
+}
+
+</script>
+
+</body>
+</html>
